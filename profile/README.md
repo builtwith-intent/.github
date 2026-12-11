@@ -11,4 +11,4 @@ An AI coding agent cannot reconstruct that reasoning. It reads what the code doe
 
 > That is the whole reason the tool exists, and it is what the name is for. Intent tracks the _intent_, so an agent working in your codebase is reading the reasoning rather than inferring it.
 
-[builtwithintent.dev](https://builtwithintent.dev) &middot; [source](https://github.com/builtwith-intent/intent) &middot; [docs](https://github.com/builtwith-intent/intent/tree/main/docs) &middot; [slack](https://builtwithagents.slack.com)
+[builtwithintent.dev](https://builtwithintent.dev) &middot; [source](https://github.com/builtwith-intent/intent) &middot; [projects](https://builtwithintent.dev/projects) &middot; [docs](https://github.com/builtwith-intent/intent/tree/main/docs) &middot; [slack](https://builtwithagents.slack.com)
